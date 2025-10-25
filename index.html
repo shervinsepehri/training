@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+        }
+        body{
+            background-color: rgb(224, 224, 224);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        main{
+            width: 90%;
+            height: 100vh;
+            /* background-color: rgb(164, 26, 26); */
+        }
+        .container{
+            width: 100%;
+            display: flex;
+            column-gap: 5px;
+            justify-content: space-around;
+        }
+        .child{
+            width: 50%;
+            height: 200px;
+            background-color: rgb(172, 177, 180);
+
+        }
+        h3{
+            padding: 13px;
+        }
+        p{
+            padding: 19px;
+            text-align: justify;
+        }
+        .childe-right{
+            display: flex;
+            background-color: rgb(172, 172, 172);
+            row-gap: 5px;
+        }
+        @media (max-width:768px) {
+            .container{
+                flex-direction: column;
+                row-gap: 5px;
+            }
+            .child{
+                width: 100%;
+            }
+        }
+        
+
+            
+        
+
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="child">
+                <h3>SHERVIN</h3>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus quasi, ratione perferendis consectetur molestias tempore deleniti, asperiores enim reprehenderit nihil modi pariatur voluptatibus numquam alias aut eligend
+                    i similique reiciendis? Alias?
+                </p>
+
+            </div>
+            <div class="childe-right">
+                <h3>MAMAD
+                </h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia assumenda, ipsum qui iste eveniet vitae repudiandae molestias exercitationem nisi, ad dicta iure aperiam necessitatibus fugiat nihil at hic? Eveniet, tempora!</p>
+            </div>
+        </div>
+    </main>
+
+
+    
+</body>
+</html>
